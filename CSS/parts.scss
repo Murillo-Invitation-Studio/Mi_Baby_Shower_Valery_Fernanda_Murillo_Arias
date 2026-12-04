@@ -35,3 +35,60 @@
         transform: scale(0.97);
     }
 }
+
+@keyframes fadeUp {
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.scroll-indicator{
+    position: absolute;
+    bottom: 0px;
+    margin-top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+
+    h3{
+        margin-bottom: 10px;
+        color: $color-negro;
+    }
+
+    span{
+        display: block;
+        width: 18px;
+        height: 18px;
+        border-right: 3px solid $color-negro;
+        border-bottom: 3px solid $color-negro;
+        transform: rotate(45deg);
+        margin: -10px auto;
+        animation: scrollDown 2s infinite;
+    }
+
+    span:nth-child(3){
+        animation-delay: .1s;
+    }
+}
+
+@keyframes scrollDown{
+    0%{
+        opacity: 0;
+        transform: rotate(45deg) translate(-10px,-10px);
+    }
+
+    50%{
+        opacity: 1;
+    }
+
+    100%{
+        opacity: 0;
+        transform: rotate(45deg) translate(10px,10px);
+    }
+}

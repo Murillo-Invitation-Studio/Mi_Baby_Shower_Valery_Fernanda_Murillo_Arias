@@ -27,6 +27,55 @@
   transform: scale(0.97);
 }
 
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.scroll-indicator {
+  position: absolute;
+  bottom: 0px;
+  margin-top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+.scroll-indicator h3 {
+  margin-bottom: 10px;
+  color: #000;
+}
+.scroll-indicator span {
+  display: block;
+  width: 18px;
+  height: 18px;
+  border-right: 3px solid #000;
+  border-bottom: 3px solid #000;
+  transform: rotate(45deg);
+  margin: -10px auto;
+  animation: scrollDown 2s infinite;
+}
+.scroll-indicator span:nth-child(3) {
+  animation-delay: 0.1s;
+}
+
+@keyframes scrollDown {
+  0% {
+    opacity: 0;
+    transform: rotate(45deg) translate(-10px, -10px);
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(45deg) translate(10px, 10px);
+  }
+}
 @media (max-width: 430px) {
   .Titulo_Cabezera {
     left: 50%;
@@ -48,7 +97,7 @@
     margin-top: -20px;
   }
   .Titulo_Cabezera .scroll-indicator {
-    margin-top: 10px;
+    margin-top: 100px;
   }
   .Padrinos .Icono_Cruz {
     margin: 25px auto 10px;
@@ -72,11 +121,13 @@ body .Fondo {
 
 .Portada {
   position: relative;
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
   overflow: hidden;
+  text-align: center;
+  padding: 20px;
 }
 .Portada .Foto_Portada {
   position: absolute;
@@ -87,29 +138,49 @@ body .Fondo {
      object-fit: cover;
   z-index: 0;
 }
-.Portada .Titulo_Portada {
-  text-align: center;
-  max-width: 700px;
-  padding: 20px;
+.Portada .Foto_Portada::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(1px);
+  z-index: 1;
+}
+
+.Fondo_Blanco {
+  background: #fff;
+  padding: 40px;
+  margin: 0 auto 30px;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.Fondo_Blanco .Titulo_Presentacion {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  width: 100%;
+  padding: 0px;
+  animation: fadeUp 1.8s ease;
+}
+.Fondo_Blanco .Titulo_Presentacion h1 {
+  font-size: clamp(1.2rem, 3vw, 2rem);
   color: #000;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
 }
-.Portada .Titulo_Portada h1 {
-  font-family: "Cormorant Garamond", serif;
-  font-size: 1.8rem;
-  margin-bottom: 10px;
-}
-.Portada .Titulo_Portada h2 {
+.Fondo_Blanco .Titulo_Presentacion h2 {
   font-family: "Great Vibes", cursive;
   font-size: clamp(3rem, 8vw, 5rem);
   margin: 10px 0;
   white-space: normal;
 }
-.Portada .Titulo_Portada h3 {
+.Fondo_Blanco .Titulo_Presentacion h3 {
   font-family: "Cormorant Garamond", serif, bold;
   font-size: 20px;
   margin: 20px 0 0 0;
 }
-.Portada .Titulo_Portada p {
+.Fondo_Blanco .Titulo_Presentacion p {
   font-family: "Cormorant Garamond", serif;
   font-size: 1.4rem;
   margin-top: 15px;
@@ -120,19 +191,12 @@ body .Fondo {
   padding: 20px;
   margin: 0 0 100px;
 }
-.Presentacion h2,
-.Confirmacion h2 {
-  font-family: "Great Vibes", cursive;
-  font-size: 45px;
-  margin-top: 0;
-  margin-bottom: 100px;
-  color: #B8962E;
-}
 .Presentacion p,
 .Confirmacion p {
   font-family: "Cormorant Garamond", serif;
   font-size: 25px;
-  margin-top: -50px;
+  margin-top: -10px;
+  font-style: bold;
 }
 
 .boton {

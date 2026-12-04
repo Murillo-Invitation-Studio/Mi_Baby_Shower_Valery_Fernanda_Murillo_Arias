@@ -26,11 +26,13 @@ body{
 //====================================================
 .Portada{
     position: relative;
-    height: 100vh;
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
     overflow: hidden;
+    text-align: center;
+    padding: 20px;
 
     .Foto_Portada{
         position: absolute;
@@ -39,18 +41,43 @@ body{
         height: 100%;
         object-fit: cover;
         z-index: 0;
-    }
 
-    .Titulo_Portada{
-        text-align: center;
-        max-width: 700px;
-        padding: 20px;
-        color: $color-negro;
+        // Oscurece ligeramente la imagen
+        &::before{
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.35);
+            backdrop-filter: blur(1px);
+            z-index: 1;
+        }
+    }
+}
+
+//====================================================
+//  Seccion detalles del evento
+//====================================================
+.Fondo_Blanco{
+    background: $color-blanco;
+    padding: 40px;
+    margin: 0 auto 30px;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+    .Titulo_Presentacion{
+        position: relative;
+        z-index: 2;
+        max-width: 800px;
+        width: 100%;
+        padding: 0px;
+        animation: fadeUp 1.8s ease;
         
         h1{
-            font-family: $font-texto;
-            font-size: 1.8rem;
-            margin-bottom: 10px;
+            font-size: clamp(1.2rem, 3vw, 2rem);
+            color: $color-negro;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
         }
 
         h2{
@@ -74,26 +101,16 @@ body{
     }
 }
 
-//====================================================
-//  Seccion detalles del evento
-//====================================================
 .Presentacion,
 .Confirmacion{
     padding: 20px;
     margin: 0 0 100px;
 
-    h2{
-        font-family: $font-titulos;
-        font-size: $size-titulos;
-        margin-top: 0;
-        margin-bottom: 100px;
-        color: #B8962E;
-    }
-
     p{
         font-family: $font-texto;
         font-size: $size-texto;
-        margin-top: -50px;
+        margin-top: -10px;
+        font-style: bold;
     }
 }
 

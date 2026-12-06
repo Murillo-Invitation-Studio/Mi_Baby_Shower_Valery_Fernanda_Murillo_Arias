@@ -4,8 +4,8 @@
 $font-titulos: 'Great Vibes', cursive;
 $font-texto: 'Cormorant Garamond', serif;
 
-$size-titulos: 45px;
-$size-texto: 25px;
+$size-titulos: 30px;
+$size-texto: 20px;
 $size-boton: 20px;
 
 $color-grisclaro: #e4e4e4;
@@ -605,6 +605,7 @@ body{
     font-size: 13px;
     animation: fadeIn 1s ease forwards;
     animation-delay: 1s;
+    text-shadow: $shadow-titulo-pc;
 
     span{
         display: block;

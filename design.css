@@ -35,7 +35,7 @@ body {
 }
 .Titulo_Cabezera h1 {
   font-family: "Great Vibes", cursive;
-  font-size: 30px;
+  font-size: 25px;
   text-shadow: 4px 4px 0 #000;
   white-space: nowrap;
   margin: 0;
@@ -60,7 +60,7 @@ body {
 }
 .Novios h2 {
   font-family: "Great Vibes", cursive;
-  font-size: 30px;
+  font-size: 25px;
   color: #B8962E;
   margin-top: 50px;
 }
@@ -90,7 +90,7 @@ body {
 .Padres .Padres_Novio h2,
 .Padres .Padres_Novia h2 {
   font-family: "Great Vibes", cursive;
-  font-size: 30px;
+  font-size: 25px;
   margin-top: 10px;
   color: #B8962E;
 }
@@ -115,7 +115,7 @@ body {
 }
 .Padrinos h2 {
   font-family: "Great Vibes", cursive;
-  font-size: 30px;
+  font-size: 25px;
   color: #B8962E;
 }
 .Padrinos p {
@@ -144,7 +144,7 @@ body {
 }
 .Galeria h2 {
   font-family: "Great Vibes", cursive;
-  font-size: 30px;
+  font-size: 25px;
   margin: -10px 0 20px;
   color: #B8962E;
 }
@@ -185,14 +185,14 @@ body {
 }
 .section h2 {
   font-family: "Great Vibes", cursive;
-  font-size: 30px;
+  font-size: 25px;
   margin-top: 0;
   margin-bottom: 30px;
   color: #B8962E;
 }
 .section h3 {
   font-family: "Great Vibes", cursive;
-  font-size: 30px;
+  font-size: 25px;
   margin-top: 0;
   margin-bottom: 20px;
 }
@@ -290,7 +290,7 @@ body {
 }
 .Mesa_De_Regalos h2 {
   font-family: "Great Vibes", cursive;
-  font-size: 30px;
+  font-size: 25px;
   margin-bottom: 15px;
   color: #B8962E;
 }
@@ -420,7 +420,7 @@ body {
 }
 .Confirmacion h2 {
   font-family: "Great Vibes", cursive;
-  font-size: 30px;
+  font-size: 25px;
   color: #B8962E;
 }
 .Confirmacion p {
@@ -520,7 +520,7 @@ body {
 }
 .contador-wrapper h2 {
   font-family: "Great Vibes", cursive;
-  font-size: 30px;
+  font-size: 25px;
   color: #B8962E;
   margin-bottom: 0;
 }
@@ -640,11 +640,11 @@ body {
 }
 @media (max-width: 600px) {
   .Titulo_Cabezera h1 {
-    font-size: 60px;
+    font-size: 50px;
     text-shadow: 3px 3px 0 #000;
   }
   .Titulo_Cabezera p {
-    font-size: 50px;
+    font-size: 45px;
     text-shadow: 3px 3px 0 #000;
   }
   .slider {

@@ -4,7 +4,7 @@
 $font-titulos: 'Great Vibes', cursive;
 $font-texto: 'Cormorant Garamond', serif;
 
-$size-titulos: 30px;
+$size-titulos: 25px;
 $size-texto: 20px;
 $size-boton: 20px;
 
@@ -808,12 +808,12 @@ body{
 @media (max-width:600px){
     .Titulo_Cabezera{
         h1{
-            font-size: 60px;
+            font-size: 50px;
             text-shadow: $shadow-titulo-movil;
         }
 
         p{
-            font-size: 50px;
+            font-size: 45px;
             text-shadow: $shadow-titulo-movil;
         }
     }
